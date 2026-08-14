@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/TranscriptionService.Web/obj
+/TranscriptionService.Web/.vs/TranscriptionService.Web

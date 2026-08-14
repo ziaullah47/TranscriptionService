@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph DataVirtualized="True" GraphDirection="TopToBottom" Layout="Sugiyama" ZoomLevel="-1" xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="(@1 Namespace=TranscriptionService.Web)" Category="CodeSchema_Namespace" Bounds="19.9999999999999,952.339345470844,188.843333333333,25" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="TranscriptionService‎.Web" />
+    <Node Id="@10" Category="CodeSchema_Namespace" Bounds="162.497724112533,202.047864909577,274.893333333334,215.727499386503" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="3" Group="Expanded" Label="TranscriptionService‎.Web‎.Services" UseManualLocation="True" />
+    <Node Id="@12" Category="CodeSchema_Class" Bounds="186.424613389861,372.77526429608,139.47,25" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="4" Group="Collapsed" Label="AudioValidator" UseManualLocation="True" />
+    <Node Id="@14" Category="CodeSchema_Class" Bounds="186.586419703471,242.047964909577,193.28,25.0000000000001" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="6" Group="Collapsed" Label="AzureBlobStorageService" UseManualLocation="True" />
+    <Node Id="@16" Category="CodeSchema_Class" Bounds="182.497724112533,317.775164296079,234.893333333334,25.0000000000002" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="5" Group="Collapsed" Label="AzureSpeechTranscriptionService" UseManualLocation="True" />
+    <Node Id="@17" Category="CodeSchema_Interface" Bounds="554.405251227501,376.233520629221,142.663333333333,25" CodeSchemaProperty_IsAbstract="True" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="IAudioValidator" />
+    <Node Id="@18" Category="CodeSchema_Interface" Bounds="554.405251227502,431.233620629221,166.066666666667,25" CodeSchemaProperty_IsAbstract="True" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="IBlobStorageService" />
+    <Node Id="@19" Category="CodeSchema_Interface" Bounds="554.405251227501,486.233815366057,169.366666666667,24.9999999999999" CodeSchemaProperty_IsAbstract="True" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="ITranscriptionService" />
+    <Node Id="@2" Category="CodeSchema_Assembly" Bounds="-1.13686837721616E-13,55.1767187970271,1372.50865804036,942.162726673817" CodeSchemaProperty_StrongName="TranscriptionService.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="NotFetched" FetchedChildrenCount="6" FilePath="$(7c734a94-0463-720d-cebe-7b37602580eb.OutputPath)" Group="Expanded" Label="TranscriptionService.Web.dll" />
+    <Node Id="@20" Category="CodeSchema_Class" Bounds="514.690251867885,789.740640597195,108.186666666666,25" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="Segment" />
+    <Node Id="@22" Category="CodeSchema_Class" Bounds="822.111668512595,197.268639067955,510.397032877604,141.92039831543" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="6" Group="Expanded" Label="TranscriptionController" />
+    <Node Id="@23" Category="CodeSchema_Class" Bounds="496.728585201219,734.740540597195,144.11,25" CodeSchemaProperty_IsPublic="True" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="TranscriptResult" />
+    <Node Id="@25" Category="CodeSchema_Method" Bounds="517.032335185097,353.813070657813,114.47,25.96" CodeSchemaProperty_IsConstructor="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsSpecialName="True" DelayedCrossGroupLinksState="Fetched" Label="AudioValidator" UseManualLocation="True" />
+    <Node Id="@26" Category="CodeSchema_Method" Bounds="373.527689687819,216.887768778401,168.28,25.96" CodeSchemaProperty_IsConstructor="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsSpecialName="True" DelayedCrossGroupLinksState="Fetched" Label="AzureBlobStorageService" UseManualLocation="True" />
+    <Node Id="@27" Category="CodeSchema_Method" Bounds="601.669055989583,415.52206880357,209.893333333333,25.96" CodeSchemaProperty_IsConstructor="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsSpecialName="True" DelayedCrossGroupLinksState="Fetched" Label="AzureSpeechTranscriptionService" UseManualLocation="True" />
+    <Node Id="@29" Category="CodeSchema_Method" Bounds="878.30851828473,237.268845879478,110.423333333333,25.9600000000001" CodeSchemaProperty_IsPublic="True" DelayedCrossGroupLinksState="Fetched" Label="UploadToBlob" />
+    <Node Id="@3" Category="CodeSchema_Namespace" Bounds="728.385106317074,95.1768187970271,62.1999999999998,25" DelayedChildNodesState="NotFetched" DelayedCrossGroupLinksState="Fetched" Group="Collapsed" Label="::" />
+    <Node Id="@32" Category="CodeSchema_Method" Bounds="467.162277890736,160.927659076527,170.083333333333,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="DownloadToStreamAsync" UseManualLocation="True" />
+    <Node Id="@33" Category="CodeSchema_Method" Bounds="571.807827764576,216.887768778401,152.763333333333,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="GetContentTypeAsync" UseManualLocation="True" />
+    <Node Id="@34" Category="CodeSchema_Method" Bounds="1018.84021546897,237.268739067955,89.3599999999999,25.9600000000001" CodeSchemaProperty_IsPublic="True" DelayedCrossGroupLinksState="Fetched" Label="Transcribe" />
+    <Node Id="@35" Category="CodeSchema_Method" Bounds="313.832188000884,160.927659076527,123.33,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="UploadFileAsync" UseManualLocation="True" />
+    <Node Id="@36" Category="CodeSchema_Method" Bounds="386.182314204262,353.813070657813,100.17,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="IsSupported" UseManualLocation="True" />
+    <Node Id="@37" Category="CodeSchema_Method" Bounds="450.449025472005,415.52206880357,120.333333333333,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="TranscribeAsync" UseManualLocation="True" />
+    <Node Id="@38" Category="CodeSchema_Method" Bounds="1139.19036805686,237.268845879478,156.66,25.9600000000001" CodeSchemaProperty_IsConstructor="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsSpecialName="True" DelayedCrossGroupLinksState="Fetched" Label="TranscriptionController" />
+    <Node Id="@39" Category="CodeSchema_Method" Bounds="667.245744838144,160.927659076527,126.346666666667,25.96" CodeSchemaProperty_IsFinal="True" CodeSchemaProperty_IsPublic="True" CodeSchemaProperty_IsVirtual="True" DelayedCrossGroupLinksState="Fetched" Label="UploadTextAsync" UseManualLocation="True" />
+    <Node Id="@40" Category="CodeSchema_Field" Bounds="319.640650398619,409.773184183203,155.253333333333,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_allowedContentTypes" UseManualLocation="True" />
+    <Node Id="@41" Category="CodeSchema_Field" Bounds="504.982327555703,409.773184183203,138.57,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_allowedExtensions" UseManualLocation="True" />
+    <Node Id="@42" Category="CodeSchema_Field" Bounds="842.111668512595,293.228928887291,118.816666666667,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_audioValidator" />
+    <Node Id="@43" Category="CodeSchema_Field" Bounds="991.506607477438,293.228928887291,144.026666666667,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_blobStorageService" />
+    <Node Id="@44" Category="CodeSchema_Field" Bounds="368.109040730794,471.48216880357,139.013333333333,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_chunkSizeSeconds" UseManualLocation="True" />
+    <Node Id="@45" Category="CodeSchema_Field" Bounds="491.924850319121,272.847851825499,122.04,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_containerClient" UseManualLocation="True" />
+    <Node Id="@46" Category="CodeSchema_Field" Bounds="537.504025472005,471.48216880357,76.2233333333334,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_region" UseManualLocation="True" />
+    <Node Id="@47" Category="CodeSchema_Field" Bounds="643.932389322917,471.48216880357,125.366666666667,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_subscriptionKey" UseManualLocation="True" />
+    <Node Id="@48" Category="CodeSchema_Field" Bounds="1166.53203472353,293.228928887291,145.976666666667,25.96" CodeSchemaProperty_IsPrivate="True" DelayedCrossGroupLinksState="Fetched" Label="_transcriptionService" />
+    <Node Id="@5" Category="CodeSchema_Namespace" Bounds="802.111668512595,157.268539067955,550.396971842447,201.92059831543" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="1" Group="Expanded" Label="TranscriptionService‎.Web‎.Controllers" UseManualLocation="True" />
+    <Node Id="@7" Category="CodeSchema_Namespace" Bounds="517.728584560834,336.233420629221,242.72,195.000494736836" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="3" Group="Expanded" Label="TranscriptionService‎.Web‎.Interfaces" UseManualLocation="True" />
+    <Node Id="@8" Category="CodeSchema_Namespace" Bounds="453.486918534552,694.740440597196,230.593333333333,140.0003" DelayedChildNodesState="Fetched" DelayedCrossGroupLinksState="Fetched" FetchedChildrenCount="2" Group="Expanded" Label="TranscriptionService‎.Web‎.Models" UseManualLocation="True" />
+  </Nodes>
+  <Links>
+    <Link Source="@10" Target="@12" Category="Contains" FetchingParent="@10" />
+    <Link Source="@10" Target="@14" Category="Contains" FetchingParent="@10" />
+    <Link Source="@10" Target="@16" Category="Contains" FetchingParent="@10" />
+    <Link Source="@12" Target="@17" Category="Implements" Bounds="353.104264058938,309.297737804654,383.194539630762,191.805170102972" Weight="1" />
+    <Link Source="@12" Target="@25" Category="Contains" FetchingParent="@12" />
+    <Link Source="@12" Target="@36" Category="Contains" FetchingParent="@12" />
+    <Link Source="@12" Target="@40" Category="Contains" FetchingParent="@12" />
+    <Link Source="@12" Target="@41" Category="Contains" FetchingParent="@12" />
+    <Link Source="@14" Target="@18" Category="Implements" Bounds="368.372686754755,181.109783888996,392.945362960269,372.827061873116" Weight="1" />
+    <Link Source="@14" Target="@26" Category="Contains" FetchingParent="@14" />
+    <Link Source="@14" Target="@32" Category="Contains" FetchingParent="@14" />
+    <Link Source="@14" Target="@33" Category="Contains" FetchingParent="@14" />
+    <Link Source="@14" Target="@35" Category="Contains" FetchingParent="@14" />
+    <Link Source="@14" Target="@39" Category="Contains" FetchingParent="@14" />
+    <Link Source="@14" Target="@45" Category="Contains" FetchingParent="@14" />
+    <Link Source="@16" Target="@19" Category="Implements" Bounds="385.311689522948,256.836983275498,377.384116875716,352.154363265307" Weight="1" />
+    <Link Source="@16" Target="@27" Category="Contains" FetchingParent="@16" />
+    <Link Source="@16" Target="@37" Category="Contains" FetchingParent="@16" />
+    <Link Source="@16" Target="@44" Category="Contains" FetchingParent="@16" />
+    <Link Source="@16" Target="@46" Category="Contains" FetchingParent="@16" />
+    <Link Source="@16" Target="@47" Category="Contains" FetchingParent="@16" />
+    <Link Source="@19" Target="@23" Category="References" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@2" Target="(@1 Namespace=TranscriptionService.Web)" Category="Contains" FetchingParent="@2" />
+    <Link Source="@2" Target="@10" Category="Contains" FetchingParent="@2" />
+    <Link Source="@2" Target="@3" Category="Contains" FetchingParent="@2" />
+    <Link Source="@2" Target="@5" Category="Contains" FetchingParent="@2" />
+    <Link Source="@2" Target="@7" Category="Contains" FetchingParent="@2" />
+    <Link Source="@2" Target="@8" Category="Contains" FetchingParent="@2" />
+    <Link Source="@22" Target="@29" Category="Contains" FetchingParent="@22" />
+    <Link Source="@22" Target="@34" Category="Contains" FetchingParent="@22" />
+    <Link Source="@22" Target="@38" Category="Contains" FetchingParent="@22" />
+    <Link Source="@22" Target="@42" Category="Contains" FetchingParent="@22" />
+    <Link Source="@22" Target="@43" Category="Contains" FetchingParent="@22" />
+    <Link Source="@22" Target="@48" Category="Contains" FetchingParent="@22" />
+    <Link Source="@23" Target="@20" Category="References" Bounds="568.783569335938,759.739440917969,0,21" IsSourceVirtualized="True" Weight="6" />
+    <Link Source="@25" Target="@40" Category="CodeSchema_FieldWrite" Bounds="446.904052734375,379.77294921875,86.307861328125,27.2869567871094" Weight="1" />
+    <Link Source="@25" Target="@41" Category="CodeSchema_FieldWrite" Bounds="574.267333984375,379.77294921875,0,21" Weight="1" />
+    <Link Source="@26" Target="@45" Category="CodeSchema_FieldRead" Bounds="479.767357716283,242.848031744168,43.3173702971294,25.4419867533018" Weight="2">
+      <Category Ref="CodeSchema_FieldWrite" />
+    </Link>
+    <Link Source="@27" Target="@44" Category="CodeSchema_FieldRead" Bounds="508.821990966797,441.48193359375,135.398834228516,28.1669921875" Weight="2">
+      <Category Ref="CodeSchema_FieldWrite" />
+    </Link>
+    <Link Source="@27" Target="@46" Category="CodeSchema_FieldRead" Bounds="614.27783203125,441.48193359375,61.9522705078125,26.4645080566406" Weight="2">
+      <Category Ref="CodeSchema_FieldWrite" />
+    </Link>
+    <Link Source="@27" Target="@47" Category="CodeSchema_FieldRead" Bounds="706.61572265625,441.48193359375,0,21" Weight="2">
+      <Category Ref="CodeSchema_FieldWrite" />
+    </Link>
+    <Link Source="@29" Target="@17" Category="CodeSchema_Calls" Bounds="783.476037370247,209.841190795899,205.632091414879,287.965814076638" IsTargetVirtualized="True" Weight="1" />
+    <Link Source="@29" Target="@18" Category="CodeSchema_Calls" Bounds="792.758089774753,209.841190795899,198.110886147246,342.499615097856" IsTargetVirtualized="True" Weight="1" />
+    <Link Source="@29" Target="@42" Category="CodeSchema_FieldRead" Bounds="913.410278320313,263.228973388672,12.6875,22.1871643066406" Weight="1" />
+    <Link Source="@29" Target="@43" Category="CodeSchema_FieldRead" Bounds="963.673889160156,263.228973388672,61.4260864257813,26.4414978027344" Weight="1" />
+    <Link Source="@3" Target="@12" Category="References" Bounds="365.137438325476,119.824888098683,370.064595357515,160.8845602407" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@3" Target="@14" Category="References" Bounds="447.787127140748,112.322150707525,284.257664103394,42.4580987290354" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@3" Target="@16" Category="References" Bounds="416.202740559233,118.206408713104,316.849636337098,110.663019990959" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@3" Target="@17" Category="References" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@3" Target="@18" Category="References" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@3" Target="@19" Category="References" IsSourceVirtualized="True" Weight="1" />
+    <Link Source="@32" Target="@45" Category="CodeSchema_FieldRead" Bounds="552.289879394031,186.888031744168,0.509460479092695,76.9601971909233" Weight="1" />
+    <Link Source="@33" Target="@45" Category="CodeSchema_FieldRead" Bounds="582.796726703501,242.848031744168,43.3006043144558,25.4408289861919" Weight="1" />
+    <Link Source="@34" Target="@17" Category="CodeSchema_Calls" Bounds="790.023538759869,209.841190795899,323.824183398017,289.294061943939" IsTargetVirtualized="True" Weight="2" />
+    <Link Source="@34" Target="@18" Category="CodeSchema_Calls" Bounds="798.685435261198,209.841190795899,317.69308928695,343.68128258556" IsTargetVirtualized="True" Weight="3" />
+    <Link Source="@34" Target="@19" Category="CodeSchema_Calls" Bounds="798.336147481461,209.841190795899,319.624046227938,398.271251736606" IsTargetVirtualized="True" Weight="1" />
+    <Link Source="@34" Target="@23" Category="References" Bounds="989.390479431871,209.841190795899,135.547447168478,511.590889632707" Weight="9" />
+    <Link Source="@34" Target="@42" Category="CodeSchema_FieldRead" Bounds="947.603088378906,263.228973388672,78.3410034179688,27.0614624023438" Weight="2" />
+    <Link Source="@34" Target="@43" Category="CodeSchema_FieldRead" Bounds="1063.52026367188,263.228973388672,0,20.9999694824219" Weight="3" />
+    <Link Source="@34" Target="@48" Category="CodeSchema_FieldRead" Bounds="1104.34375,263.228973388672,85.7762451171875,27.2729187011719" Weight="1" />
+    <Link Source="@35" Target="@45" Category="CodeSchema_FieldRead" Bounds="436.798645019531,185.319519042969,115.867431640625,78.5292358398438" Weight="1" />
+    <Link Source="@36" Target="@40" Category="CodeSchema_FieldRead" Bounds="411.459350585938,379.77294921875,15.7618713378906,22.6162719726563" Weight="2" />
+    <Link Source="@36" Target="@41" Category="CodeSchema_FieldRead" Bounds="468.276611328125,379.77294921875,65.6410522460938,26.617919921875" Weight="1" />
+    <Link Source="@37" Target="@20" Category="References" IsTargetVirtualized="True" Weight="8">
+      <Category Ref="CodeSchema_Calls" />
+    </Link>
+    <Link Source="@37" Target="@23" Category="References" IsTargetVirtualized="True" Weight="14">
+      <Category Ref="CodeSchema_Calls" />
+    </Link>
+    <Link Source="@37" Target="@44" Category="CodeSchema_FieldRead" Bounds="461.690948486328,441.48193359375,31.9923095703125,24.5245361328125" Weight="2" />
+    <Link Source="@37" Target="@46" Category="CodeSchema_FieldRead" Bounds="525.692565917969,441.48193359375,28.0257568359375,24.1280212402344" Weight="1" />
+    <Link Source="@37" Target="@47" Category="CodeSchema_FieldRead" Bounds="556.078186035156,441.48193359375,96.4208984375,27.5291442871094" Weight="1" />
+    <Link Source="@38" Target="@17" Category="References" Weight="1" />
+    <Link Source="@38" Target="@18" Category="References" Weight="1" />
+    <Link Source="@38" Target="@19" Category="References" Weight="1" />
+    <Link Source="@38" Target="@42" Category="CodeSchema_FieldWrite" Bounds="969.743103027344,263.228973388672,174.480529785156,30.8984680175781" Weight="1" />
+    <Link Source="@38" Target="@43" Category="CodeSchema_FieldWrite" Bounds="1107.69958496094,263.228973388672,74.1002197265625,26.9262390136719" Weight="1" />
+    <Link Source="@38" Target="@48" Category="CodeSchema_FieldWrite" Bounds="1222.62329101563,263.228973388672,8.501220703125,21.6240234375" Weight="1" />
+    <Link Source="@39" Target="@45" Category="CodeSchema_FieldRead" Bounds="555.365173339844,186.029541015625,112.779602050781,77.8728332519531" Weight="1" />
+    <Link Source="@42" Target="@17" Category="References" Bounds="783.994519971834,265.801273803711,172.723310449308,232.109785959198" Weight="1" />
+    <Link Source="@43" Target="@18" Category="References" Bounds="801.219163253555,265.801273803711,313.059700903472,288.234108309719" Weight="1" />
+    <Link Source="@48" Target="@19" Category="References" Weight="1" />
+    <Link Source="@5" Target="@22" Category="Contains" FetchingParent="@5" />
+    <Link Source="@7" Target="@17" Category="Contains" FetchingParent="@7" />
+    <Link Source="@7" Target="@18" Category="Contains" FetchingParent="@7" />
+    <Link Source="@7" Target="@19" Category="Contains" FetchingParent="@7" />
+    <Link Source="@8" Target="@20" Category="Contains" FetchingParent="@8" />
+    <Link Source="@8" Target="@23" Category="Contains" FetchingParent="@8" />
+  </Links>
+  <Categories>
+    <Category Id="CodeSchema_Assembly" Label="Assembly" BasedOn="File" CanBeDataDriven="True" DefaultAction="Microsoft.Contains" Icon="CodeSchema_Assembly" NavigationActionLabel="Assemblies" />
+    <Category Id="CodeSchema_Calls" Label="Calls" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Called By" OutgoingActionLabel="Calls" />
+    <Category Id="CodeSchema_Class" Label="Class" BasedOn="CodeSchema_Type" CanBeDataDriven="True" DefaultAction="Node:Both:CodeSchema_Member" Icon="CodeSchema_Class" NavigationActionLabel="Classes" />
+    <Category Id="CodeSchema_Field" Label="Field" BasedOn="CodeSchema_Member" CanBeDataDriven="True" DefaultAction="Microsoft.Contains" Icon="CodeSchema_Field" NavigationActionLabel="Fields" />
+    <Category Id="CodeSchema_FieldRead" Label="Field Read" BasedOn="CodeSchema_FieldReference" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Read By" OutgoingActionLabel="Reads Fields" />
+    <Category Id="CodeSchema_FieldReference" Label="Field Reference" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Referenced By" OutgoingActionLabel="References Fields" />
+    <Category Id="CodeSchema_FieldWrite" Label="Field Write" BasedOn="CodeSchema_FieldReference" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Written By" OutgoingActionLabel="Writes Fields" />
+    <Category Id="CodeSchema_Interface" Label="Interface" BasedOn="CodeSchema_Type" CanBeDataDriven="True" DefaultAction="Node:Both:CodeSchema_Member" Icon="CodeSchema_Interface" NavigationActionLabel="Interfaces" />
+    <Category Id="CodeSchema_Member" Label="Member" CanBeDataDriven="True" DefaultAction="Microsoft.Contains" Icon="CodeSchema_Field" NavigationActionLabel="Members" />
+    <Category Id="CodeSchema_Method" Label="Method" BasedOn="CodeSchema_Member" CanBeDataDriven="True" DefaultAction="Link:Forward:CodeSchema_Calls" Icon="CodeSchema_Method" NavigationActionLabel="Methods" />
+    <Category Id="CodeSchema_Namespace" Label="Namespace" CanBeDataDriven="True" DefaultAction="Node:Both:CodeSchema_Type" Icon="CodeSchema_Namespace" NavigationActionLabel="Namespaces" />
+    <Category Id="CodeSchema_Type" Label="Type" CanBeDataDriven="True" DefaultAction="Node:Both:CodeSchema_Member" Icon="CodeSchema_Class" NavigationActionLabel="Types" />
+    <Category Id="Contains" Label="Contains" Description="Whether the source of the link contains the target object" CanBeDataDriven="False" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Contained By" IsContainment="True" OutgoingActionLabel="Contains" />
+    <Category Id="File" Label="File" CanBeDataDriven="True" DefaultAction="Microsoft.Contains" Icon="File" NavigationActionLabel="Files" />
+    <Category Id="Implements" Label="Implements" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Implemented by" OutgoingActionLabel="Implements" />
+    <Category Id="References" Label="References" CanBeDataDriven="True" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Referenced By" OutgoingActionLabel="References" />
+  </Categories>
+  <Properties>
+    <Property Id="Bounds" DataType="System.Windows.Rect" />
+    <Property Id="CanBeDataDriven" Label="CanBeDataDriven" Description="CanBeDataDriven" DataType="System.Boolean" />
+    <Property Id="CanLinkedNodesBeDataDriven" Label="CanLinkedNodesBeDataDriven" Description="CanLinkedNodesBeDataDriven" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsAbstract" Label="Is Abstract" Description="Flag to indicate member is 'Abstract' does not provide a full implementation" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsConstructor" Label="Is Constructor" Description="Flag to indicate the method is a constructor" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsFinal" Label="Is Final" Description="Flag to indicate the member is 'Final' and cannot be derived from" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsPrivate" Label="Is Private" Description="Flag to indicate the scope is Private" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsPublic" Label="Is Public" Description="Flag to indicate the scope is Public" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsSpecialName" Label="Is Special Name" Description="Flag to indicate the method is treated in a special way by some compilers" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_IsVirtual" Label="Is Virtual" Description="Flag to indicate the method can be overridden" DataType="System.Boolean" />
+    <Property Id="CodeSchemaProperty_StrongName" Label="StrongName" Description="StrongName" DataType="System.String" />
+    <Property Id="DataVirtualized" Label="Data Virtualized" Description="If true, the graph can contain nodes and links that represent data for virtualized nodes/links (i.e. not actually created in the graph)." DataType="System.Boolean" />
+    <Property Id="DefaultAction" Label="DefaultAction" Description="DefaultAction" DataType="System.String" />
+    <Property Id="DelayedChildNodesState" Label="Delayed Child Nodes State" Description="Unspecified if the delayed child nodes state is not specified. NotFetched if the group contains child nodes that are not fetched into the graph yet. Fetched if the group has all its delayed child nodes already fetched." DataType="Microsoft.VisualStudio.GraphModel.DelayedDataState" />
+    <Property Id="DelayedCrossGroupLinksState" Label="Delayed Cross-Group Links State" Description="Unspecified if the delayed cross-group links state is not specified. NotFetched if delayed cross-group links on this node are not fetched into the graph yet. Fetched if all delayed cross-group links have already fetched." DataType="Microsoft.VisualStudio.GraphModel.DelayedDataState" />
+    <Property Id="Expression" DataType="System.String" />
+    <Property Id="FetchedChildrenCount" DataType="System.Int32" />
+    <Property Id="FetchingParent" DataType="Microsoft.VisualStudio.GraphModel.GraphNodeId" />
+    <Property Id="FilePath" Label="File Path" Description="File Path" DataType="System.String" />
+    <Property Id="GraphDirection" DataType="Microsoft.VisualStudio.Diagrams.Layout.LayoutOrientation" />
+    <Property Id="Group" Label="Group" Description="Display the node as a group" DataType="Microsoft.VisualStudio.GraphModel.GraphGroupStyle" />
+    <Property Id="GroupLabel" DataType="System.String" />
+    <Property Id="Icon" Label="Icon" Description="Icon" DataType="System.String" />
+    <Property Id="IncomingActionLabel" Label="IncomingActionLabel" Description="IncomingActionLabel" DataType="System.String" />
+    <Property Id="IsContainment" DataType="System.Boolean" />
+    <Property Id="IsEnabled" DataType="System.Boolean" />
+    <Property Id="IsSourceVirtualized" Label="Link Source Virtualized" Description="If true, the link source end contains data for virtualized nodes/links (i.e. not actually created in the graph)." DataType="System.Boolean" />
+    <Property Id="IsTargetVirtualized" Label="Link Target Virtualized" Description="If true, the link target end contains data for virtualized nodes/links (i.e. not actually created in the graph)." DataType="System.Boolean" />
+    <Property Id="Label" Label="Label" Description="Displayable label of an Annotatable object" DataType="System.String" />
+    <Property Id="Layout" DataType="System.String" />
+    <Property Id="NavigationActionLabel" Label="NavigationActionLabel" Description="NavigationActionLabel" DataType="System.String" />
+    <Property Id="OutgoingActionLabel" Label="OutgoingActionLabel" Description="OutgoingActionLabel" DataType="System.String" />
+    <Property Id="TargetType" DataType="System.Type" />
+    <Property Id="UseManualLocation" DataType="System.Boolean" />
+    <Property Id="Value" DataType="System.String" />
+    <Property Id="ValueLabel" DataType="System.String" />
+    <Property Id="Visibility" Label="Visibility" Description="Defines whether a node in the graph is visible or not" DataType="System.Windows.Visibility" />
+    <Property Id="Weight" Label="Weight" Description="Weight" DataType="System.Double" />
+    <Property Id="ZoomLevel" DataType="System.String" />
+  </Properties>
+  <QualifiedNames>
+    <Name Id="Assembly" Label="Assembly" ValueType="Uri" />
+    <Name Id="Member" Label="Member" ValueType="System.Object" />
+    <Name Id="Name" Label="Name" ValueType="System.String" />
+    <Name Id="Namespace" Label="Namespace" ValueType="System.String" />
+    <Name Id="OverloadingParameters" Label="Parameter" ValueType="Microsoft.VisualStudio.GraphModel.GraphNodeIdCollection" Formatter="NameValueNoEscape" />
+    <Name Id="Type" Label="Type" ValueType="System.Object" />
+  </QualifiedNames>
+  <IdentifierAliases>
+    <Alias n="1" Uri="Assembly=$(7c734a94-0463-720d-cebe-7b37602580eb.OutputPathUri)" />
+    <Alias n="2" Id="(@1)" />
+    <Alias n="3" Id="(@1 Namespace=::)" />
+    <Alias n="4" Id="Namespace=TranscriptionService.Web.Controllers" />
+    <Alias n="5" Id="(@1 @4)" />
+    <Alias n="6" Id="Namespace=TranscriptionService.Web.Interfaces" />
+    <Alias n="7" Id="(@1 @6)" />
+    <Alias n="8" Id="(@1 Namespace=TranscriptionService.Web.Models)" />
+    <Alias n="9" Id="Namespace=TranscriptionService.Web.Services" />
+    <Alias n="10" Id="(@1 @9)" />
+    <Alias n="11" Id="Type=AudioValidator" />
+    <Alias n="12" Id="(@1 @9 @11)" />
+    <Alias n="13" Id="Type=AzureBlobStorageService" />
+    <Alias n="14" Id="(@1 @9 @13)" />
+    <Alias n="15" Id="Type=AzureSpeechTranscriptionService" />
+    <Alias n="16" Id="(@1 @9 @15)" />
+    <Alias n="17" Id="(@1 @6 Type=IAudioValidator)" />
+    <Alias n="18" Id="(@1 @6 Type=IBlobStorageService)" />
+    <Alias n="19" Id="(@1 @6 Type=ITranscriptionService)" />
+    <Alias n="20" Id="(@1 Namespace=TranscriptionService.Web.Models Type=Segment)" />
+    <Alias n="21" Id="Type=TranscriptionController" />
+    <Alias n="22" Id="(@1 @4 @21)" />
+    <Alias n="23" Id="(@1 Namespace=TranscriptionService.Web.Models Type=TranscriptResult)" />
+    <Alias n="24" Uri="Assembly=$(ProgramFilesUri)/dotnet/packs/Microsoft.AspNetCore.App.Ref/9.0.17/ref/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll" />
+    <Alias n="25" Id="(@1 @9 @11 Member=(Name=.ctor OverloadingParameters=[(@24 Namespace=Microsoft.Extensions.Configuration Type=IConfiguration)]))" />
+    <Alias n="26" Id="(@1 @9 @13 Member=(Name=.ctor OverloadingParameters=[(@24 Namespace=Microsoft.Extensions.Configuration Type=IConfiguration)]))" />
+    <Alias n="27" Id="(@1 @9 @15 Member=(Name=.ctor OverloadingParameters=[(@24 Namespace=Microsoft.Extensions.Configuration Type=IConfiguration)]))" />
+    <Alias n="28" Uri="Assembly=$(ProgramFilesUri)/dotnet/packs/Microsoft.AspNetCore.App.Ref/9.0.17/ref/net9.0/Microsoft.AspNetCore.Http.Features.dll" />
+    <Alias n="29" Id="(@1 @4 @21 Member=(Name=UploadToBlob OverloadingParameters=[(@28 Namespace=Microsoft.AspNetCore.Http Type=IFormFile)]))" />
+    <Alias n="30" Uri="Assembly=$(ProgramFilesUri)/dotnet/packs/Microsoft.NETCore.App.Ref/9.0.17/ref/net9.0/System.Runtime.dll" />
+    <Alias n="31" Id="(@30 Namespace=System Type=String)" />
+    <Alias n="32" Id="(@1 @9 @13 Member=(Name=DownloadToStreamAsync OverloadingParameters=[@31]))" />
+    <Alias n="33" Id="(@1 @9 @13 Member=(Name=GetContentTypeAsync OverloadingParameters=[@31]))" />
+    <Alias n="34" Id="(@1 @4 @21 Member=(Name=Transcribe OverloadingParameters=[(@28 Namespace=Microsoft.AspNetCore.Http Type=IFormFile),@31]))" />
+    <Alias n="35" Id="(@1 @9 @13 Member=(Name=UploadFileAsync OverloadingParameters=[(@30 Namespace=System.IO Type=Stream),@31]))" />
+    <Alias n="36" Id="(@1 @9 @11 Member=(Name=IsSupported OverloadingParameters=[@31,@31]))" />
+    <Alias n="37" Id="(@1 @9 @15 Member=(Name=TranscribeAsync OverloadingParameters=[(@30 Namespace=System.IO Type=Stream),@31,(@30 Namespace=System.Threading Type=CancellationToken)]))" />
+    <Alias n="38" Id="(@1 @4 @21 Member=(Name=.ctor OverloadingParameters=[@19,@18,@17]))" />
+    <Alias n="39" Id="(@1 @9 @13 Member=(Name=UploadTextAsync OverloadingParameters=[@31,@31,@31]))" />
+    <Alias n="40" Id="(@1 @9 @11 Member=_allowedContentTypes)" />
+    <Alias n="41" Id="(@1 @9 @11 Member=_allowedExtensions)" />
+    <Alias n="42" Id="(@1 @4 @21 Member=_audioValidator)" />
+    <Alias n="43" Id="(@1 @4 @21 Member=_blobStorageService)" />
+    <Alias n="44" Id="(@1 @9 @15 Member=_chunkSizeSeconds)" />
+    <Alias n="45" Id="(@1 @9 @13 Member=_containerClient)" />
+    <Alias n="46" Id="(@1 @9 @15 Member=_region)" />
+    <Alias n="47" Id="(@1 @9 @15 Member=_subscriptionKey)" />
+    <Alias n="48" Id="(@1 @4 @21 Member=_transcriptionService)" />
+  </IdentifierAliases>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="Results" ValueLabel="True">
+      <Condition Expression="HasCategory('QueryResult')" />
+      <Setter Property="Background" Value="#FFBCFFBE" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Test Project" ValueLabel="Test Project">
+      <Condition Expression="HasCategory('CodeMap_TestProject')" />
+      <Setter Property="Icon" Value="CodeMap_TestProject" />
+      <Setter Property="Background" Value="#FF307A69" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Web Project" ValueLabel="Web Project">
+      <Condition Expression="HasCategory('CodeMap_WebProject')" />
+      <Setter Property="Icon" Value="CodeMap_WebProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Windows Store Project" ValueLabel="Windows Store Project">
+      <Condition Expression="HasCategory('CodeMap_WindowsStoreProject')" />
+      <Setter Property="Icon" Value="CodeMap_WindowsStoreProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Phone Project" ValueLabel="Phone Project">
+      <Condition Expression="HasCategory('CodeMap_PhoneProject')" />
+      <Setter Property="Icon" Value="CodeMap_PhoneProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Portable Library" ValueLabel="Portable Library">
+      <Condition Expression="HasCategory('CodeMap_PortableLibraryProject')" />
+      <Setter Property="Icon" Value="CodeMap_PortableLibraryProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="WPF Project" ValueLabel="WPF Project">
+      <Condition Expression="HasCategory('CodeMap_WpfProject')" />
+      <Setter Property="Icon" Value="CodeMap_WpfProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="VSIX Project" ValueLabel="VSIX Project">
+      <Condition Expression="HasCategory('CodeMap_VsixProject')" />
+      <Setter Property="Icon" Value="CodeMap_VsixProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Modeling Project" ValueLabel="Modeling Project">
+      <Condition Expression="HasCategory('CodeMap_ModelingProject')" />
+      <Setter Property="Icon" Value="CodeMap_ModelingProject" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Assembly" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Assembly')" />
+      <Setter Property="Background" Value="#FF094167" />
+      <Setter Property="Stroke" Value="#FF094167" />
+      <Setter Property="Icon" Value="CodeSchema_Assembly" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Namespace" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Namespace')" />
+      <Setter Property="Background" Value="#FF0E619A" />
+      <Setter Property="Stroke" Value="#FF0E619A" />
+      <Setter Property="Icon" Value="CodeSchema_Namespace" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Interface" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Interface')" />
+      <Setter Property="Background" Value="#FF1382CE" />
+      <Setter Property="Stroke" Value="#FF1382CE" />
+      <Setter Property="Icon" Value="CodeSchema_Interface" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Struct" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Struct')" />
+      <Setter Property="Background" Value="#FF1382CE" />
+      <Setter Property="Stroke" Value="#FF1382CE" />
+      <Setter Property="Icon" Value="CodeSchema_Struct" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Enumeration" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Enum')" />
+      <Setter Property="Background" Value="#FF1382CE" />
+      <Setter Property="Stroke" Value="#FF1382CE" />
+      <Setter Property="Icon" Value="CodeSchema_Enum" />
+      <Setter Property="LayoutSettings" Value="List" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Delegate" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Delegate')" />
+      <Setter Property="Background" Value="#FF1382CE" />
+      <Setter Property="Stroke" Value="#FF1382CE" />
+      <Setter Property="Icon" Value="CodeSchema_Delegate" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Class" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Type')" />
+      <Setter Property="Background" Value="#FF0E70C0" />
+      <Setter Property="Stroke" Value="#FF0E70C0" />
+      <Setter Property="Icon" Value="CodeSchema_Class" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Property" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Property')" />
+      <Setter Property="Background" Value="#FFE0E0E0" />
+      <Setter Property="Stroke" Value="#FFE0E0E0" />
+      <Setter Property="Icon" Value="CodeSchema_Property" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Method" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Method') Or HasCategory('CodeSchema_CallStackUnresolvedMethod')" />
+      <Setter Property="Background" Value="#FFE0E0E0" />
+      <Setter Property="Stroke" Value="#FFE0E0E0" />
+      <Setter Property="Icon" Value="CodeSchema_Method" />
+      <Setter Property="LayoutSettings" Value="List" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Event" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Event')" />
+      <Setter Property="Background" Value="#FFE0E0E0" />
+      <Setter Property="Stroke" Value="#FFE0E0E0" />
+      <Setter Property="Icon" Value="CodeSchema_Event" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Field" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Field')" />
+      <Setter Property="Background" Value="#FFE0E0E0" />
+      <Setter Property="Stroke" Value="#FFE0E0E0" />
+      <Setter Property="Icon" Value="CodeSchema_Field" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Out Parameter" ValueLabel="Has category">
+      <Condition Expression="CodeSchemaProperty_IsOut = 'True'" />
+      <Setter Property="Icon" Value="CodeSchema_OutParameter" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Parameter" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_Parameter')" />
+      <Setter Property="Icon" Value="CodeSchema_Parameter" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Local Variable" ValueLabel="Has category">
+      <Condition Expression="HasCategory('CodeSchema_LocalExpression')" />
+      <Setter Property="Icon" Value="CodeSchema_LocalExpression" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Externals" ValueLabel="Has category">
+      <Condition Expression="HasCategory('Externals')" />
+      <Setter Property="Background" Value="#FF424242" />
+      <Setter Property="Stroke" Value="#FF424242" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Inherits From" ValueLabel="True">
+      <Condition Expression="HasCategory('InheritsFrom')" />
+      <Setter Property="Stroke" Value="#FF00A600" />
+      <Setter Property="StrokeDashArray" Value="2 0" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Implements" ValueLabel="True">
+      <Condition Expression="HasCategory('Implements')" />
+      <Setter Property="Stroke" Value="#8000A600" />
+      <Setter Property="StrokeDashArray" Value="2 2" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Calls" ValueLabel="True">
+      <Condition Expression="HasCategory('CodeSchema_Calls')" />
+      <Setter Property="Stroke" Value="#FFFF00FF" />
+      <Setter Property="StrokeDashArray" Value="2 0" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Function Pointer" ValueLabel="True">
+      <Condition Expression="HasCategory('CodeSchema_FunctionPointer')" />
+      <Setter Property="Stroke" Value="#FFFF00FF" />
+      <Setter Property="StrokeDashArray" Value="2 2" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Field Read" ValueLabel="True">
+      <Condition Expression="HasCategory('CodeSchema_FieldRead')" />
+      <Setter Property="Stroke" Value="#FF00AEEF" />
+      <Setter Property="StrokeDashArray" Value="2 2" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Field Write" ValueLabel="True">
+      <Condition Expression="HasCategory('CodeSchema_FieldWrite')" />
+      <Setter Property="Stroke" Value="#FF00AEEF" />
+      <Setter Property="DrawArrow" Value="true" />
+      <Setter Property="IsHidden" Value="false" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Inherits From" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('InheritsFrom') And Target.HasCategory('CodeSchema_Class')" />
+      <Setter Property="TargetDecorator" Value="OpenArrow" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Implements" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('Implements') And Target.HasCategory('CodeSchema_Interface')" />
+      <Setter Property="TargetDecorator" Value="OpenArrow" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Comment Link" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="Source.HasCategory('Comment')" />
+      <Setter Property="Stroke" Value="#FFE5C365" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Cursor Location Changed" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="IsCursorLocation" />
+      <Setter Property="IndicatorWest" Value="WestIndicator" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Disabled Breakpoint Location Changed" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="DisabledBreakpointCount" />
+      <Setter Property="IndicatorWest" Value="WestIndicator" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Enabled Breakpoint Location Changed" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="EnabledBreakpointCount" />
+      <Setter Property="IndicatorWest" Value="WestIndicator" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Instruction Pointer Location Changed" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="IsInstructionPointerLocation" />
+      <Setter Property="IndicatorWest" Value="WestIndicator" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Current Callstack Changed" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="IsCurrentCallstackFrame" />
+      <Setter Property="IndicatorWest" Value="WestIndicator" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Return" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('CodeSchema_ReturnTypeLink')" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="References" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('References')" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Uses Attribute" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('CodeSchema_AttributeUse')" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Solution Folder" ValueLabel="True" Visibility="Hidden">
+      <Condition Expression="HasCategory('CodeMap_SolutionFolder')" />
+      <Setter Property="Background" Value="#FFDEBA83" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="Project Reference" ValueLabel="Project Reference">
+      <Condition Expression="HasCategory('CodeMap_ProjectReference')" />
+      <Setter Property="Stroke" Value="#9A9A9A" />
+      <Setter Property="StrokeDashArray" Value="2 2" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+    <Style TargetType="Link" GroupLabel="External Reference" ValueLabel="External Reference">
+      <Condition Expression="HasCategory('CodeMap_ExternalReference')" />
+      <Setter Property="Stroke" Value="#9A9A9A" />
+      <Setter Property="StrokeDashArray" Value="2 2" />
+      <Setter Property="DrawArrow" Value="true" />
+    </Style>
+  </Styles>
+  <Paths>
+    <Path Id="7c734a94-0463-720d-cebe-7b37602580eb.OutputPath" Value="C:\Users\HP\source\repos\TranscriptionService\TranscriptionService.Web\bin\Debug\net9.0\TranscriptionService.Web.dll" />
+    <Path Id="7c734a94-0463-720d-cebe-7b37602580eb.OutputPathUri" Value="file:///C:/Users/HP/source/repos/TranscriptionService/TranscriptionService.Web/bin/Debug/net9.0/TranscriptionService.Web.dll" />
+    <Path Id="ProgramFilesUri" Value="file:///C:/Program Files" />
+  </Paths>
+</DirectedGraph>
